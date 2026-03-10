@@ -1,0 +1,10 @@
+Ex 1: 5/5
+
+Ex 2: 4,25/5
+
+Dos comentaris: pots utilitzar la funció esta_viu() així:
+      if personatge1.esta_viu():
+          bloc de codi
+Perquè la funció esta_viu() et retorna True o False
+
+Per altra banda; calia pujar el nivell del personatge guanyador un cop acaba el combat.
